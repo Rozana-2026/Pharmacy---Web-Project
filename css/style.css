@@ -194,3 +194,17 @@ ul {
   color: #78877e;
   font-size: 13px;
 }
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-heading h2 {
+  color: #174c36;
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.section-heading > p:last-child {
+  color: #78877e;
+}
