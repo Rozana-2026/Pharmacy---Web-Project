@@ -163,3 +163,34 @@ ul {
 .image-placeholder p {
   color: #527361;
 }
+.benefits {
+  padding: 35px 0;
+  background-color: #ffffff;
+}
+
+.benefits-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.benefit {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex: 1;
+}
+
+.benefit span {
+  font-size: 35px;
+}
+
+.benefit h3 {
+  color: #174c36;
+  font-size: 17px;
+}
+
+.benefit p {
+  color: #78877e;
+  font-size: 13px;
+}
