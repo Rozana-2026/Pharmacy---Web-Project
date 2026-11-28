@@ -24,3 +24,62 @@ ul {
 .section-padding {
   padding: 80px 0;
 }
+.subtitle {
+  color: #29966a;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.header {
+  background-color: #ffffff;
+  padding: 20px 0;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+}
+.logo {
+  color: #174c36;
+  font-size: 28px;
+  font-weight: bold;
+}
+.logo span {
+  color: #35a875;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 30px;
+}
+
+.navbar a {
+  color: #35483e;
+  font-size: 15px;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #35a875;
+}
+
+.nav-buttons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.login-btn {
+  color: #25865d;
+  font-weight: bold;
+}
+.register-btn {
+  background-color: #29966a;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 7px;
+}
