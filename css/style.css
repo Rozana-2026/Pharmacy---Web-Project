@@ -208,3 +208,36 @@ ul {
 .section-heading > p:last-child {
   color: #78877e;
 }
+
+.categories {
+  background-color: #f7fbf8;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+.category-card {
+  background-color: white;
+  padding: 30px 20px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s;
+}
+
+.category-icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.category-card h3 {
+  color: #174c36;
+  margin-bottom: 8px;
+}
+
+.category-card p {
+  color: #78877e;
+  font-size: 14px;
+}
