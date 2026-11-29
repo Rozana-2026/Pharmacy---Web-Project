@@ -447,3 +447,65 @@ ul {
     margin: 0 auto;
   }
 }
+.catalog-hero {
+    min-height: 330px;
+    background: linear-gradient(rgba(22, 65, 48, 0.78), rgba(22, 65, 48, 0.78)),
+                url("https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    color: white;
+}
+.catalog-hero-content {
+    max-width: 750px;
+}
+
+.hero-small-text {
+    color: #b9e5c9;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+.catalog-hero h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.catalog-hero p {
+    font-size: 16px;
+}
+.catalog-section {
+    padding: 70px 0;
+    background-color: #f8fbf9;
+}
+
+.catalog-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.catalog-heading h2 {
+    color: #244c3a;
+    font-size: 32px;
+    margin: 8px 0;
+}
+
+.catalog-heading p:last-child {
+    color: #718078;
+}
+.search-box {
+    max-width: 650px;
+    margin: 30px auto;
+    display: flex;
+    align-items: center;
+    background: white;
+    border: 1px solid #dce8e0;
+    border-radius: 8px;
+    padding: 0 18px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
