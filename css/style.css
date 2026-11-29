@@ -289,3 +289,34 @@ ul {
 .product-link:hover {
   text-decoration: underline;
 }
+
+.about-section {
+  background-color: #eff9f3;
+  padding: 75px 0;
+}
+
+.about-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.about-content > div:first-child {
+  flex: 1;
+}
+
+.about-content h2 {
+  color: #174c36;
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.about-content p:not(.subtitle) {
+  color: #65766d;
+  margin-bottom: 25px;
+  max-width: 650px;
+}
+
+.about-icon {
+  font-size: 120px;
+}
