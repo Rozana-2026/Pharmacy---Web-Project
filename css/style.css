@@ -241,3 +241,51 @@ ul {
   color: #78877e;
   font-size: 14px;
 }
+
+.products {
+  background-color: #ffffff;
+
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 25px;
+}
+
+.product-card {
+  background-color: #f7fbf8;
+  padding: 35px 20px;
+  text-align: center;
+  border-radius: 12px;
+  border: 1px solid #e6f0e9;
+  transition: transform 0,3s;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+.product-icon {
+  font-size: 65px;
+  margin-bottom: 15px;
+}
+
+.product-card h3 {
+  color: #174c36;
+  margin-bottom: 8px;
+}
+
+.product-card p {
+  color: #78877e;
+  margin-bottom: 18px;
+}
+
+.product-link {
+  color: #29966a;
+  font-weight: bold;
+}
+
+.product-link:hover {
+  text-decoration: underline;
+}
