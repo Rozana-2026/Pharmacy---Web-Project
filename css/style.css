@@ -630,3 +630,39 @@ ul {
     padding: 30px;
     font-size: 16px;
 }
+@media (max-width: 900px) {
+    .catalog-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .catalog-hero h1 {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 600px) {
+    .catalog-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .catalog-hero {
+        min-height: 280px;
+    }
+
+    .catalog-hero h1 {
+        font-size: 27px;
+    }
+
+    .catalog-heading h2 {
+        font-size: 26px;
+    }
+
+    .category-filters {
+        gap: 8px;
+    }
+
+    .filter-btn {
+        padding: 9px 13px;
+        font-size: 12px;
+    }
+}
