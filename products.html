@@ -1,294 +1,247 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Products - LifePharm</title>
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
     <header class="header">
-        <div class="container nav-container">
-            <a href="index.html" class="logo">Life<span>Pharm</span></a>
+      <div class="container nav-container">
+        <a href="index.html" class="logo">Life<span>Pharm</span></a>
 
-            <nav class="nav">
-                <a href="index.html">Home</a>
-                <a href="products.html" class="active">Products</a>
-                <a href="about.html">About Us</a>
-                <a href="contact.html">Contact</a>
+        <nav class="nav">
+          <a href="index.html">Home</a>
+          <a href="products.html" class="active">Products</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </nav>
 
-            </nav>
-
-            <div class="nav-buttons">
-                <a href="login.html" class="login-btn">Login</a>
-                <a href="register.html" class="register-btn">Register</a>
-
-            </div>
-
+        <div class="nav-buttons">
+          <a href="login.html" class="login-btn">Login</a>
+          <a href="register.html" class="register-btn">Register</a>
         </div>
-
+      </div>
     </header>
 
     <section class="catalog-hero">
-        <div class="catalog-hero-content">
-            <p class="hero-small-text">WELCOME TO LIFEPHARM</p>
-            <h1>Find Everything You Need for Your Health</h1>
-            <p>
-                Discover quality healthcare products, vitamins, skincare and everyday essentials.
-            </p>
-
-        </div>
-
+      <div class="catalog-hero-content">
+        <p class="hero-small-text">WELCOME TO LIFEPHARM</p>
+        <h1>Find Everything You Need for Your Health</h1>
+        <p>
+          Discover quality healthcare products, vitamins, skincare and everyday
+          essentials.
+        </p>
+      </div>
     </section>
     <main>
-        <section class="catalog-section">
-            <div class="container">
-                <div class="catalog-heading">
-                    <p class="subtitle">OUR PHARMACY</p>
-                    <h2>Explore Our Products</h2>
-                    <p>Find the right products for your everyday needs.</p>
+      <section class="catalog-section">
+        <div class="container">
+          <div class="catalog-heading">
+            <p class="subtitle">OUR PHARMACY</p>
+            <h2>Explore Our Products</h2>
+            <p>Find the right products for your everyday needs.</p>
+          </div>
 
+          <div class="search-box">
+            <input
+              type="text"
+              id="product-search"
+              placeholder="Search for products..."
+            />
+            <span>🔍</span>
+          </div>
+          <div class="category-filters">
+            <button class="filter-btn active" data-category="all">
+              All Products
+            </button>
+
+            <button class="filter-btn" data-category="skincare">
+              Skin Care
+            </button>
+
+            <button class="filter-btn" data-category="vitamins">
+              Vitamins
+            </button>
+
+            <button class="filter-btn" data-category="medicines">
+              Medicines
+            </button>
+
+            <button class="filter-btn" data-category="baby">Baby Care</button>
+
+            <button class="filter-btn" data-category="first-aid">
+              First Aid
+            </button>
+          </div>
+
+          <div class="catalog-grid">
+            <article class="catalog-card" data-category="vitamins">
+              <div class="catalog-image vitamin-image">
+                <img src="images/Vitamin-C.jpg" alt="Vitamin C" />
+              </div>
+              <div class="catalog-info">
+                <span class="product-category">VITAMINS</span>
+                <h3>Vitamin C</h3>
+                <p>Daily vitamin supplement.</p>
+                <div class="product-bottom">
+                  <span class="product-price">$5.99</span>
+                  <button class="details-btn" type="button">
+                    View Details
+                  </button>
                 </div>
+              </div>
+            </article>
 
-                <div class="search-box">
-                    <input 
-                    type="text"
-                    id="product-search"
-                    placeholder="Search for products..."
-
-                    >
-                    <span>🔍</span>
-
+            <article class="catalog-card" data-category="vitamins">
+              <div class="catalog-image">
+                <img src="images/VitaminD.jpg" alt="Vitamin D3" />
+              </div>
+              <div class="catalog-info">
+                <span class="products-category">Vitamins</span>
+                <h3>Vitamin D3</h3>
+                <p>Vitamin D supplement.</p>
+                <div class="product-bottom">
+                  <span class="product-price">$7.50</span>
+                  <button class="details-btn" type="button">
+                    View Details
+                  </button>
                 </div>
-                <div class="category-filters">
-                    <button class="filter-btn active" data-category="all">
-                        All Products
+              </div>
+            </article>
 
-                    </button>
-
-                    <button class="filter-btn" data-category="skincare">
-                        Skin Care
-
-                    </button>
-
-                    <button class="filter-btn" data-category="vitamins">
-                        Vitamins
-
-                    </button>
-
-                    <button class="filter-btn" data-category="medicines">
-                        Medicines
-
-                    </button>
-
-                    <button class="filter-btn" data-category="baby">
-                        Baby Care
-
-                    </button>
-
-                    <button class="filter-btn" data-category="first-aid">
-                        First Aid
-
-                    </button>
-
+            <article class="catalog-card" data-category="skincare">
+              <div class="catalog-image">
+                <img src="images/Moinsturizing.jpg" alt="Moinsturizing Cream" />
+              </div>
+              <div class="catalog-info">
+                <span class="product-category">SKIN CARE</span>
+                <h3>Moistruising Cream</h3>
+                <p>Daily skin hydration.</p>
+                <div class="product-bottom">
+                  <span class="product-price">$9.99</span>
+                  <button class="details-btn" type="button">
+                    View Details
+                  </button>
                 </div>
-
-                <div class="catalog-grid">
-
-                    <article class="catalog-card" data-category="vitamins">
-                        <div class="catalog-image vitamin-image">
-                            <img src="" alt="">
-
-                        </div>
-                        <div class="catalog-info">
-                            <span class="product-category">VITAMINS</span>
-                            <h3>Vitamin C</h3>
-                            <p>Daily vitamin supplement.</p>
-                            <div class="product-bottom">
-                                <span class="product-price">$5.99</span>
-                                <button class="details-btn" type="button">View Details</button>
-
-                            </div>
-
-                        </div>
-
-                    </article>
-
-                    <article class="catalog-card" data-category="vitamins">
-                        <div class="catalog-image">
-                            <img src="" alt="">
-
-                        </div>
-                        <div class="catalog-info">
-                            <span class="products-category">Vitamins</span>
-                            <h3>Vitamin D3</h3>
-                            <p>Vitamin D supplement.</p>
-                            <div class="product-bottom">
-                                <span class="product-price">$7.50</span>
-                                <button class="details-btn" type="button">View Details</button>
-
-                            </div>
-
-                        </div>
-
-                    </article>
-
-                    <article class="catalog-card" data-category="skincare">
-                        <div class="catalog-image">
-                            <img src="" alt="">
-
-                        </div>
-                        <div class="catalog-info">
-                            <span class="product-category">SKIN CARE</span>
-                            <h3>Moistruising Cream</h3>
-                            <p>Daily skin hydration.</p>
-                            <div class="product-bottom">
-                                <span class="product-price">$9.99</span>
-                                <button class="details-btn" type="button">View Details</button>
-
-                            </div>
-
-                        </div>
-
-                    </article>
-                    <article class="catalog-card" data-category="skincare">
-                        <div class="catalog-image">
-                            <img src="" alt="">
-
-                        </div>
-                        <div class="catalog-info">
-                            <span class="product-category">SKIN CARE</span>
-                            <h3>Sun Protection SPF 50</h3>
-                            <p>Daily sun protection.</p>
-                            <div class="product-bottom">
-                                <span class="product-price">$12.50</span>
-                                <button class="details-btn" type="button">View Details</button>
-
-                            </div>
-
-                        </div>
-
-                    </article>
-                    <article class="catalog-card" data-category="medicines">
-                        <div class="catalog-image">
-                            <img src="" alt="">
-
-                        </div>
-                        <div class="catalog-info">
-                            <span class="product-category">MEDICINES</span>
-                            <h3>Paracetamol</h3>
-                            <p>Common over-the-counter medicine.</p>
-                            <div class="product-bottom">
-                                <span class="product-price">$2.50</span>
-                                <button class="details-btn" type="button">View Details</button>
-
-                            </div>
-
-                        </div>
-
-                    </article>
-                    <article class="catalog-card" data-category="baby">
-                        <div class="catalog-image">
-                            <img src="" alt="">
-
-                        </div>
-                        <div class="catalog-info">
-                            <span class="product-category">BABY CARE</span>
-                            <h3>Baby Lotion</h3>
-                            <p>Gentle daily baby care.</p>
-                            <div class="product-bottom">
-                                <span class="product-price">$6.99</span>
-                                <button class="details-btn" type="button">View Details</button>
-
-                            </div>
-
-                        </div>
-
-                    </article>
-                    <article class="catalog-card" data-category="first-aid">
-                        <div class="catalog-image">
-                            <img src="" alt="">
-
-                        </div>
-                        <div class="catalog-info">
-                            <span class="product-category">FIRST AID</span>
-                            <h3>Adhesive Bandages</h3>
-                            <p>Everyday first aid essentials.</p>
-                            <div class="product-bottom">
-                                <span class="product-price">$1.99</span>
-                                <button class="details-btn" type="button">View Details</button>
-
-                            </div>
-
-                        </div>
-
-                    </article>
-                    <article class="catalog-card" data-category="first-aid">
-                        <div class="catalog-image">
-                            <img src="" alt="">
-
-                        </div>
-                        <div class="catalog-info">
-                            <span class="product-category">FIRST AID</span>
-                            <h3>First Aid Kit</h3>
-                            <p>Useful first aid essentials</p>
-                            <div class="product-bottom">
-                                <span class="product-price">14.99</span>
-                                <button class="details-btn" type="button">View Details</button>
-
-                            </div>
-
-                        </div>
-
-                    </article>
-
-
-
+              </div>
+            </article>
+            <article class="catalog-card" data-category="skincare">
+              <div class="catalog-image">
+                <img src="images/SPF50.jpg" alt="Sun Protection SPF 50" />
+              </div>
+              <div class="catalog-info">
+                <span class="product-category">SKIN CARE</span>
+                <h3>Sun Protection SPF 50</h3>
+                <p>Daily sun protection.</p>
+                <div class="product-bottom">
+                  <span class="product-price">$12.50</span>
+                  <button class="details-btn" type="button">
+                    View Details
+                  </button>
                 </div>
+              </div>
+            </article>
+            <article class="catalog-card" data-category="medicines">
+              <div class="catalog-image">
+                <img src="images/Paracetamol.jpg" alt="Paracetamol" />
+              </div>
+              <div class="catalog-info">
+                <span class="product-category">MEDICINES</span>
+                <h3>Paracetamol</h3>
+                <p>Common over-the-counter medicine.</p>
+                <div class="product-bottom">
+                  <span class="product-price">$2.50</span>
+                  <button class="details-btn" type="button">
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article class="catalog-card" data-category="baby">
+              <div class="catalog-image">
+                <img src="images/Babylotion.jpg" alt="Baby Lotion" />
+              </div>
+              <div class="catalog-info">
+                <span class="product-category">BABY CARE</span>
+                <h3>Baby Lotion</h3>
+                <p>Gentle daily baby care.</p>
+                <div class="product-bottom">
+                  <span class="product-price">$6.99</span>
+                  <button class="details-btn" type="button">
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article class="catalog-card" data-category="first-aid">
+              <div class="catalog-image">
+                <img src="images/BandAid.jpg" alt="Adhesive Bandages" />
+              </div>
+              <div class="catalog-info">
+                <span class="product-category">FIRST AID</span>
+                <h3>Adhesive Bandages</h3>
+                <p>Everyday first aid essentials.</p>
+                <div class="product-bottom">
+                  <span class="product-price">$1.99</span>
+                  <button class="details-btn" type="button">
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article class="catalog-card" data-category="first-aid">
+              <div class="catalog-image">
+                <img src="images/FirstAidKid.jpg" alt="First Aid Kid" />
+              </div>
+              <div class="catalog-info">
+                <span class="product-category">FIRST AID</span>
+                <h3>First Aid Kit</h3>
+                <p>Useful first aid essentials</p>
+                <div class="product-bottom">
+                  <span class="product-price">14.99</span>
+                  <button class="details-btn" type="button">
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
 
-                <p id="no-products" class="no-products" hidden>
-                    No products found. Try another search.
-
-                </p>
-
-            </div>
-
-        </section>
+          <p id="no-products" class="no-products" hidden>
+            No products found. Try another search.
+          </p>
+        </div>
+      </section>
     </main>
 
     <footer class="footer">
-        <div class="container footer-content">
-
-            <div class="footer-column">
-                <h2>Life<span>Pharm</span></h2>
-                <p>Your health, our priority.</p>
-
-            </div>
-            <div class="footer-column">
-                <h3>Quick Links</h3>
-                <a href="index.html">Home</a>
-                <a href="products.html">Products</a>
-                <a href="about.html">About Us</a>
-                <a href="contact.html">Contact</a>
-
-            </div>
-
-            <div class="footer-column">
-                <h3>Contact Us</h3>
-                <p>Email: info@lifepharm.com</p>
-                <p>Phone: +383 49 123 456</p>
-
-            </div>
-
+      <div class="container footer-content">
+        <div class="footer-column">
+          <h2>Life<span>Pharm</span></h2>
+          <p>Your health, our priority.</p>
+        </div>
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
         </div>
 
-        <div class="footer-bottom">
-            <p>&copy; 2026 LifePharm. All rights reserved</p>
-
+        <div class="footer-column">
+          <h3>Contact Us</h3>
+          <p>Email: info@lifepharm.com</p>
+          <p>Phone: +383 49 123 456</p>
         </div>
+      </div>
 
+      <div class="footer-bottom">
+        <p>&copy; 2026 LifePharm. All rights reserved</p>
+      </div>
     </footer>
 
     <script src="js/products.js"></script>
-</body>
+  </body>
 </html>
