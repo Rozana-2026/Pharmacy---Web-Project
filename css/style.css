@@ -761,3 +761,32 @@ a {
   align-items: center;
   gap: 15px;
 }
+
+.login-btn
+.register-btn {
+  padding: 9px 25px;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.login-btn {
+  color: #246747;
+  border: 1px solid #246747;
+}
+
+.register-btn {
+  background-color: #246747;
+  color: #ffffff;
+  border: 1px solid #246747;
+}
+
+.login-btn:hover {
+  background-color: #edf4ef;
+}
+
+.register-btn:hover {
+  background-color: #174b36;
+}
+
+
