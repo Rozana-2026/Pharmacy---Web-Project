@@ -1014,4 +1014,42 @@ a {
   background-color: #174b36;
 }
 
+.footer {
+  background-color: #174b36;
+  color: #ffffff;
+  padding: 22px 0;
+}
+
+.footer-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 27px;
+  font-weight: bold;
+}
+
+.footer-logo .logo-icon {
+  background-color: #ffffff;
+  color: #246747;
+}
+
+.footer-brand p {
+  margin-left: 48px;
+  font-size: 14px;
+}
+
+.footer-links,
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+}
+
+
 
