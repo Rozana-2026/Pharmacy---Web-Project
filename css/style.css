@@ -963,4 +963,55 @@ a {
   display: block;
 }
 
+.product-info{
+  padding: 10px 13px 12px;
+}
+
+.product-category {
+  color: #55a66b;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.product-info h3 {
+  color: #222222;
+  font-size: 16px;
+  margin: 2px 0 ;
+}
+
+.product-info p {
+  color: #666666;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.product-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.price {
+  color: #246747;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.details-btn {
+  display: inline-block;
+  padding: 7px 14px;
+  border-radius: 9px;
+  background-color: #246747;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: bold;
+  white-space: nowrap;
+  transition: 0.3;
+}
+
+.details-btn:hover {
+  background-color: #174b36;
+}
+
 
