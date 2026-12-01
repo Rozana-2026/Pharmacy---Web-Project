@@ -839,4 +839,41 @@ a {
   margin: 0 auto;
 }
 
+.products-section {
+  padding-top: 18px;
+  padding-bottom: 35px;
+}
+
+.search-box {
+  max-width: 1050px;
+  height: 46px;
+  margin: 0 auto 12px;
+  display: flex;
+  align-items: center;
+  border: 1px solid #e0e9e3;
+  border-radius: 30px;
+  background-color: #ffffff;
+  box-shadow: 0.3px 12px rgba(30, 70, 48, 0.06);
+  padding: 0 18px;
+}
+
+.search-box input {
+  flex: 1;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparet;
+  font-size: 15px;
+  color: #263b32;
+}
+
+.search-box input::placeholder {
+  color: #77777732;
+}
+
+.search-icon {
+  font-size: 27px;
+  color: #263b32;
+}
+
 
