@@ -947,4 +947,20 @@ a {
   box-shadow: 0 8px 22px rgba(31, 75, 52, 0.10);
 }
 
+.product-image {
+  height: 158px;
+  background-color: #edf4ef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
 
