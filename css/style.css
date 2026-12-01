@@ -692,3 +692,43 @@ a {
   text-decoration: none;
   color: inherit;
 }
+
+.header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5eee8;
+  position: relative;
+  z-index: 10;
+}
+
+.nav-container {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 27px;
+  font-weight: bold;
+  color: #174b36;
+}
+
+.logo-icon {
+  width: 39;
+  height: 39;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #246747;
+  color: #ffffff;
+  border-radius: 9px;
+  font-size: 25px;
+}
+
+.logo-green {
+  color: #55a66b;
+}
