@@ -668,3 +668,27 @@ ul {
         font-size: 12px;
     }
 }
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-derif;
+  color: #263b32;
+  background-color: #ffffff;
+  line-height: 1.6;
+}
+
+.container {
+  width: 92%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
