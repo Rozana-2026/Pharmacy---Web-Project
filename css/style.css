@@ -1051,5 +1051,45 @@ a {
   flex-direction: column;
 }
 
+.footer-links h3,
+.footer-contact h3 {
+  font-size: 17px;
+  margin-bottom: 7px;
+}
+
+.footer-links a,
+.footer-contact p {
+  font-size: 14px;
+  color: #e2eee6;
+}
+
+.footer-links a:hover {
+  color: #a9d8b5;
+}
+
+.footer-social {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-social a {
+  width: 34px;
+  height: 34px;
+  border: 2x solis #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 17px;
+  transition: 0.3s;
+}
+
+.footer-social a:hover {
+  background-color: #ffffff;
+  color: #174b36;
+}
+
 
 
