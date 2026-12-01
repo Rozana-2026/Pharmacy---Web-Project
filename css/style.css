@@ -928,4 +928,23 @@ a {
   font-size: 16px;
 }
 
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.product-card {
+  background-color: #ffffff;
+  border: 1px solid #e0eae3;
+  border-radius: 13px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(31, 75, 52, 0.10);
+}
+
 
