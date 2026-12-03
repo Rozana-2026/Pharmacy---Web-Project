@@ -1,429 +1,283 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Skin Care - LifePharm</title>
-    <link rel="stylesheet" href="css/style.css">
-</head>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
 
-<body>
+  <body>
     <header class="header">
-        <div class="container nav-container">
+      <div class="container nav-container">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">+</span>
+          <span>Life</span>
+          <span class="logo-green">Pharm</span>
+        </a>
 
-            <a href="index.html" class="logo">
-               <span class="logo-icon">+</span>
-               <span>Life</span>
-               <span class="logo-green">Pharm</span>
-            </a>
-           
+        <nav class="navigation">
+          <a href="index.html">Home</a>
+          <a href="products.html" class="active">Products</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </nav>
 
-             <nav class="navigation">
-                <a href="index.html">Home</a>
-                <a href="products.html" class="active">Products</a>
-                <a href="about.html">About Us</a>
-                <a href="contact.html">Contact</a>
-            </nav>
-
-             <div class="nav-buttons">
-                <a href="login.html" class="login-btn">Login</a>
-                <a href="register.html" class="register-btn">Register</a>
-            </div>
-
-
-
+        <div class="nav-buttons">
+          <a href="login.html" class="login-btn">Login</a>
+          <a href="register.html" class="register-btn">Register</a>
         </div>
+      </div>
     </header>
-     <section class="skin-hero">
+    <section class="skin-hero">
+      <div class="hero-content">
+        <span class="hero-label">SKIN CARE</span>
 
-        <div class="hero-content">
+        <h1>Care for Your Skin</h1>
 
-            <span class="hero-label">SKIN CARE</span>
-
-            <h1>Care for Your Skin</h1>
-
-            <p>
-                Discover our range of skincare products for healthy,
-                radiant and beautiful skin.
-            </p>
-
-        </div>
-
+        <p>
+          Discover our range of skincare products for healthy, radiant and
+          beautiful skin.
+        </p>
+      </div>
     </section>
-     <main class="container products-section">
+    <main class="container products-section">
+      <div class="search-box">
+        <input
+          type="text"
+          id="product-search"
+          placeholder="Search for products..."
+          aria-label="Search for products"
+        />
 
+        <span class="search-icon">⌕</span>
+      </div>
 
-        
-        <div class="search-box">
+      <div class="category-filters">
+        <a href="products.html" class="category-btn"> All Products </a>
 
-            <input
-                type="text"
-                id="product-search"
-                placeholder="Search for products..."
-                aria-label="Search for products"
-            >
+        <a href="skin-care.html" class="category-btn selected"> Skin Care </a>
 
-            <span class="search-icon">⌕</span>
+        <a href="vitamins.html" class="category-btn"> Vitamins </a>
 
-        </div>
+        <a href="medicines.html" class="category-btn"> Medicines </a>
 
-         <div class="category-filters">
+        <a href="baby-care.html" class="category-btn"> Baby Care </a>
 
-            <a href="products.html" class="category-btn">
-                All Products
-            </a>
+        <a href="first-aid.html" class="category-btn"> First Aid </a>
+      </div>
+      <div class="section-heading">
+        <span>OUR PHARMACY</span>
 
-            <a href="skin-care.html" class="category-btn selected">
-                Skin Care
-            </a>
+        <h2>Skin Care Products</h2>
 
-            <a href="vitamins.html" class="category-btn">
-                Vitamins
-            </a>
+        <p>Take care of your skin with our premium skincare products.</p>
+      </div>
 
-            <a href="medicines.html" class="category-btn">
-                Medicines
-            </a>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image">
+            <img src="images/Nivea.jpg" alt="Nivea Soft Cream" />
+          </div>
 
-            <a href="baby-care.html" class="category-btn">
-                Baby Care
-            </a>
+          <div class="product-info">
+            <span class="product-category">SKIN CARE</span>
 
-            <a href="first-aid.html" class="category-btn">
-                First Aid
-            </a>
+            <h3>Nivea Soft Cream</h3>
 
-        </div>
-        <div class="section-heading">
+            <p>Soft and smooth skin.</p>
 
-            <span>OUR PHARMACY</span>
+            <div class="product-bottom">
+              <span class="price">$9.99</span>
 
-            <h2>Skin Care Products</h2>
-
-            <p>
-                Take care of your skin with our premium skincare products.
-            </p>
-
-        </div>
-
-        <div class="product-grid">
-             <article class="product-card">
-
-                <div class="product-image">
-                    <img
-                        src="images/Nivea-Soft.jpg"
-                        alt="Nivea Soft Cream"
-                    >
-                </div>
-
-                <div class="product-info">
-
-                    <span class="product-category">SKIN CARE</span>
-
-                    <h3>Nivea Soft Cream</h3>
-
-                    <p>Soft and smooth skin.</p>
-
-                    <div class="product-bottom">
-
-                        <span class="price">$9.99</span>
-
-                        <a href="#" class="details-btn">
-                            View Details
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-
-            <!-- PRODUCT 2 -->
-            <article class="product-card">
-
-                <div class="product-image">
-                    <img
-                        src="images/Cerave.jpg"
-                        alt="CeraVe Moisturizing Lotion"
-                    >
-                </div>
-
-                <div class="product-info">
-
-                    <span class="product-category">SKIN CARE</span>
-
-                    <h3>CeraVe Moisturizing Lotion</h3>
-
-                    <p>Long-lasting hydration.</p>
-
-                    <div class="product-bottom">
-
-                        <span class="price">$14.99</span>
-
-                        <a href="#" class="details-btn">
-                            View Details
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-
-            <!-- PRODUCT 3 -->
-            <article class="product-card">
-
-                <div class="product-image">
-                    <img
-                        src="images/LaRochePosay.jpg"
-                        alt="La Roche-Posay Effaclar"
-                    >
-                </div>
-
-                <div class="product-info">
-
-                    <span class="product-category">SKIN CARE</span>
-
-                    <h3>La Roche-Posay Effaclar</h3>
-
-                    <p>For clear and healthy skin.</p>
-
-                    <div class="product-bottom">
-
-                        <span class="price">$16.50</span>
-
-                        <a href="#" class="details-btn">
-                            View Details
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-
-            <!-- PRODUCT 4 -->
-            <article class="product-card">
-
-                <div class="product-image">
-                    <img
-                        src="images/Vichy-SPF50.jpg"
-                        alt="Vichy Capital Soleil SPF 50"
-                    >
-                </div>
-
-                <div class="product-info">
-
-                    <span class="product-category">SKIN CARE</span>
-
-                    <h3>Vichy Capital Soleil SPF 50+</h3>
-
-                    <p>High sun protection.</p>
-
-                    <div class="product-bottom">
-
-                        <span class="price">$18.99</span>
-
-                        <a href="#" class="details-btn">
-                            View Details
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-
-            <!-- PRODUCT 5 -->
-            <article class="product-card">
-
-                <div class="product-image">
-                    <img
-                        src="images/Bioderma.jpg"
-                        alt="Bioderma Sensibio"
-                    >
-                </div>
-
-                <div class="product-info">
-
-                    <span class="product-category">SKIN CARE</span>
-
-                    <h3>Bioderma Sensibio</h3>
-
-                    <p>Soothing cleansing gel.</p>
-
-                    <div class="product-bottom">
-
-                        <span class="price">$13.99</span>
-
-                        <a href="#" class="details-btn">
-                            View Details
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-
-            <!-- PRODUCT 6 -->
-            <article class="product-card">
-
-                <div class="product-image">
-                    <img
-                        src="images/Loreal.jpg"
-                        alt="L'Oreal Revitalift"
-                    >
-                </div>
-
-                <div class="product-info">
-
-                    <span class="product-category">SKIN CARE</span>
-
-                    <h3>L'Oréal Revitalift</h3>
-
-                    <p>Anti-wrinkle care.</p>
-
-                    <div class="product-bottom">
-
-                        <span class="price">$17.99</span>
-
-                        <a href="#" class="details-btn">
-                            View Details
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-
-            <!-- PRODUCT 7 -->
-            <article class="product-card">
-
-                <div class="product-image">
-                    <img
-                        src="images/Neutrogena.jpg"
-                        alt="Neutrogena Hydro Boost"
-                    >
-                </div>
-
-                <div class="product-info">
-
-                    <span class="product-category">SKIN CARE</span>
-
-                    <h3>Neutrogena Hydro Boost</h3>
-
-                    <p>Intense hydration.</p>
-
-                    <div class="product-bottom">
-
-                        <span class="price">$15.50</span>
-
-                        <a href="#" class="details-btn">
-                            View Details
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-
-            <!-- PRODUCT 8 -->
-            <article class="product-card">
-
-                <div class="product-image">
-                    <img
-                        src="images/Garnier.jpg"
-                        alt="Garnier Face Mask"
-                    >
-                </div>
-
-                <div class="product-info">
-
-                    <span class="product-category">SKIN CARE</span>
-
-                    <h3>Garnier Face Mask</h3>
-
-                    <p>Fresh and glowing skin.</p>
-
-                    <div class="product-bottom">
-
-                        <span class="price">$3.99</span>
-
-                        <a href="#" class="details-btn">
-                            View Details
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-
-        
-
-
-        </div>
-
-    </main>   
-      <footer class="footer">
-
-        <div class="container footer-container">
-
-            <div class="footer-brand">
-                <a href="index.html" class="footer-logo">
-                    <span class="logo-icon">✚</span>
-                    LifePharm
-                </a>
-
-                <p>Your health, our priority.</p>
+              <a href="#" class="details-btn"> View Details </a>
             </div>
+          </div>
+        </article>
 
+        <!-- PRODUCT 2 -->
+        <article class="product-card">
+          <div class="product-image">
+            <img src="images/Cerave.jpg" alt="CeraVe Moisturizing Lotion" />
+          </div>
 
-            <div class="footer-links">
-                <h3>Quick Links</h3>
+          <div class="product-info">
+            <span class="product-category">SKIN CARE</span>
 
-                <a href="index.html">Home</a>
-                <a href="products.html">Products</a>
-                <a href="about.html">About Us</a>
-                <a href="contact.html">Contact</a>
+            <h3>CeraVe Moisturizing Lotion</h3>
+
+            <p>Long-lasting hydration.</p>
+
+            <div class="product-bottom">
+              <span class="price">$14.99</span>
+
+              <a href="#" class="details-btn"> View Details </a>
             </div>
+          </div>
+        </article>
 
+        <!-- PRODUCT 3 -->
+        <article class="product-card">
+          <div class="product-image">
+            <img src="images/Laroche.jpg" alt="La Roche-Posay Effaclar" />
+          </div>
 
-            <div class="footer-contact">
-                <h3>Contact Us</h3>
+          <div class="product-info">
+            <span class="product-category">SKIN CARE</span>
 
-                <p>Email: info@lifepharm.com</p>
-                <p>Phone: +383 49 123 456</p>
+            <h3>La Roche-Posay Effaclar</h3>
+
+            <p>For clear and healthy skin.</p>
+
+            <div class="product-bottom">
+              <span class="price">$16.50</span>
+
+              <a href="#" class="details-btn"> View Details </a>
             </div>
+          </div>
+        </article>
 
+        <!-- PRODUCT 4 -->
+        <article class="product-card">
+          <div class="product-image">
+            <img src="images/vichy.jpg" alt="Vichy Capital Soleil SPF 50" />
+          </div>
 
-            <div class="footer-social">
-                <a href="#" aria-label="Facebook">f</a>
-                <a href="#" aria-label="Instagram">◎</a>
-                <a href="#" aria-label="YouTube">▶</a>
+          <div class="product-info">
+            <span class="product-category">SKIN CARE</span>
+
+            <h3>Vichy Capital Soleil SPF 50+</h3>
+
+            <p>High sun protection.</p>
+
+            <div class="product-bottom">
+              <span class="price">$18.99</span>
+
+              <a href="#" class="details-btn"> View Details </a>
             </div>
+          </div>
+        </article>
 
+        <!-- PRODUCT 5 -->
+        <article class="product-card">
+          <div class="product-image">
+            <img src="images/Bioderma.jpg" alt="Bioderma Sensibio" />
+          </div>
+
+          <div class="product-info">
+            <span class="product-category">SKIN CARE</span>
+
+            <h3>Bioderma Sensibio</h3>
+
+            <p>Soothing cleansing gel.</p>
+
+            <div class="product-bottom">
+              <span class="price">$13.99</span>
+
+              <a href="#" class="details-btn"> View Details </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRODUCT 6 -->
+        <article class="product-card">
+          <div class="product-image">
+            <img src="images/Loreal.jpg" alt="L'Oreal Revitalift" />
+          </div>
+
+          <div class="product-info">
+            <span class="product-category">SKIN CARE</span>
+
+            <h3>L'Oréal Revitalift</h3>
+
+            <p>Anti-wrinkle care.</p>
+
+            <div class="product-bottom">
+              <span class="price">$17.99</span>
+
+              <a href="#" class="details-btn"> View Details </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRODUCT 7 -->
+        <article class="product-card">
+          <div class="product-image">
+            <img src="images/Neutrogena.jpg" alt="Neutrogena Hydro Boost" />
+          </div>
+
+          <div class="product-info">
+            <span class="product-category">SKIN CARE</span>
+
+            <h3>Neutrogena Hydro Boost</h3>
+
+            <p>Intense hydration.</p>
+
+            <div class="product-bottom">
+              <span class="price">$15.50</span>
+
+              <a href="#" class="details-btn"> View Details </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRODUCT 8 -->
+        <article class="product-card">
+          <div class="product-image">
+            <img src="images/Garnier.jpg" alt="Garnier Face Mask" />
+          </div>
+
+          <div class="product-info">
+            <span class="product-category">SKIN CARE</span>
+
+            <h3>Garnier Face Mask</h3>
+
+            <p>Fresh and glowing skin.</p>
+
+            <div class="product-bottom">
+              <span class="price">$3.99</span>
+
+              <a href="#" class="details-btn"> View Details </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="container footer-container">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">
+            <span class="logo-icon">✚</span>
+            LifePharm
+          </a>
+
+          <p>Your health, our priority.</p>
         </div>
 
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-contact">
+          <h3>Contact Us</h3>
+
+          <p>Email: info@lifepharm.com</p>
+          <p>Phone: +383 49 123 456</p>
+        </div>
+
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">◎</a>
+          <a href="#" aria-label="YouTube">▶</a>
+        </div>
+      </div>
     </footer>
 
-      <script src="js/script.js"></script>
-
-
-    
-
-   
-    
-</body>
+    <script src="js/script.js"></script>
+  </body>
 </html>
