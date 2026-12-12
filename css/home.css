@@ -106,4 +106,3 @@ ul { list-style: none; }
 
 .product-photos { display: flex; justify-content: center; align-items: flex-end; gap: 6px; height: 160px; margin-bottom: 18px; }
 .product-photos img { height: 100%; flex: 1; min-width: 0; object-fit: contain; }
-.product-card:nth-child(2) img { mix-blend-mode: multiply; filter: brightness(1.08) contrast(1.1); }
