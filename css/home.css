@@ -100,3 +100,6 @@ ul { list-style: none; }
   .category-grid { grid-template-columns: 1fr; }
   .navbar ul { gap: 16px; flex-wrap: wrap; }
 }
+
+.category-photos { display: flex; justify-content: center; align-items: flex-end; gap: 6px; height: 110px; margin-bottom: 14px; }
+.category-photos img { height: 100%; flex: 1; min-width: 0; object-fit: contain; }
