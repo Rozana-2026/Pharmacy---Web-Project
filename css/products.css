@@ -47,3 +47,11 @@
 .footer-column a, .footer-column p, .footer-bottom { color: #cfe6da; }
 .footer-column a:hover { color: #7fd6a8; }
 .footer-bottom { border-top-color: rgba(255, 255, 255, 0.12); }
+
+.login-btn { border: none; padding: 0; color: inherit; font-weight: 600; }
+.login-btn:hover { background: none; color: #1b7a52; }
+.register-btn { border-radius: 10px; font-weight: 600; }
+.logo { gap: 0; }
+.nav { display: flex; gap: 35px; font-weight: 600; }
+.nav a.active { color: inherit; }
+
