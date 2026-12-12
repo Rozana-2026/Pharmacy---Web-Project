@@ -1,0 +1,102 @@
+:root {
+  --dark: #0f3326;
+  --mid: #154631;
+  --green: #1b7a52;
+  --light: #7fd6a8;
+  --tint: #dff3e8;
+  --muted: #526b60;
+  --shadow: 0 8px 24px rgba(11, 34, 25, 0.1);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: "Segoe UI", Arial, sans-serif; color: #1c352b; background: #f3f9f6; line-height: 1.6; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+.container { width: 100%; max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+.section-padding { padding: 80px 0 0; }
+
+/* Header */
+.header { background: #fff; position: sticky; top: 0; z-index: 10; box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06); }
+.nav-container { display: flex; align-items: center; justify-content: space-between; height: 80px; gap: 24px; }
+.logo { font-size: 28px; font-weight: 800; color: var(--dark); }
+.logo span { color: var(--green); }
+.navbar ul, .nav-buttons { display: flex; gap: 28px; align-items: center; font-weight: 600; }
+.navbar a:hover, .login-btn:hover { color: var(--green); }
+.register-btn { background: var(--green); color: #fff; padding: 11px 24px; border-radius: 10px; }
+
+/* Butonat dhe tekstet e vogla */
+.subtitle { font-size: 13px; font-weight: 700; letter-spacing: 2px; color: var(--green); margin-bottom: 12px; }
+.main-btn { display: inline-block; background: #fff; color: var(--dark); font-weight: 700; padding: 15px 32px; border-radius: 10px; transition: 0.2s; }
+.main-btn:hover { background: var(--tint); transform: translateY(-2px); }
+
+/* Hero */
+.hero { background: linear-gradient(135deg, #0b2219, var(--mid)); color: #fff; padding: 90px 0 130px; }
+.hero-content { display: flex; align-items: center; gap: 56px; }
+.hero-text, .hero-image { flex: 1; }
+.hero .subtitle, .about-content .subtitle { color: var(--light); }
+.hero h1 { font-size: 52px; line-height: 1.12; margin-bottom: 20px; }
+.hero h1 span { display: block; color: var(--light); }
+.hero-description { color: #cfe6da; font-size: 18px; max-width: 480px; margin-bottom: 32px; }
+.image-placeholder { height: 340px; border-radius: 12px; background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(255, 255, 255, 0.14); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.image-placeholder span { font-size: 72px; line-height: 1.2; }
+.image-placeholder p { color: #cfe6da; }
+
+/* Benefits */
+.benefits { margin-top: -56px; position: relative; }
+.benefits-container { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.benefit { display: flex; align-items: center; gap: 16px; padding: 24px; }
+.benefit > span { font-size: 30px; }
+
+/* Kartat (benefit, category, product ndajnë të njëjtin stil) */
+.benefit, .category-card, .product-card { background: #fff; border-radius: 12px; box-shadow: var(--shadow); }
+.category-card, .product-card { text-align: center; transition: transform 0.25s; }
+.category-card:hover, .product-card:hover { transform: translateY(-6px); }
+.benefit p, .category-card p, .product-card p { color: var(--muted); font-size: 14px; line-height: 1.5; }
+.benefit h3, .category-card h3, .product-card h3 { color: var(--dark); margin-bottom: 4px; }
+
+/* Titujt e seksioneve */
+.section-heading { text-align: center; margin-bottom: 40px; }
+.section-heading h2 { font-size: 34px; color: var(--dark); margin-bottom: 6px; }
+.section-heading p:last-child { color: var(--muted); }
+
+/* Kategoritë dhe produktet */
+.category-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.category-card { padding: 32px 22px; }
+.product-card { padding: 22px 22px 28px; }
+.category-icon { font-size: 44px; margin-bottom: 12px; }
+.product-icon { height: 160px; display: flex; align-items: center; justify-content: center; font-size: 64px; background: var(--tint); border-radius: 10px; margin-bottom: 18px; }
+.product-card p { margin-bottom: 16px; }
+.product-link { display: inline-block; border: 2px solid var(--green); color: var(--green); font-weight: 700; padding: 8px 22px; border-radius: 10px; transition: 0.2s; }
+.product-link:hover { background: var(--green); color: #fff; }
+
+/* About */
+.about-section { padding: 80px 0; }
+.about-content { display: flex; align-items: center; justify-content: space-between; gap: 40px; background: linear-gradient(135deg, #0b2219, var(--mid)); color: #fff; border-radius: 12px; padding: 56px; }
+.about-content h2 { font-size: 32px; margin-bottom: 12px; }
+.about-content p:not(.subtitle) { color: #cfe6da; max-width: 540px; margin-bottom: 26px; }
+.about-icon { font-size: 80px; }
+
+/* Footer */
+.footer { background: #0b2219; color: #cfe6da; padding-top: 56px; }
+.footer-content { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 40px; }
+.footer h3, .footer-logo { color: #fff; margin-bottom: 12px; }
+.footer-logo span { color: var(--light); }
+.footer p, .footer li { font-size: 14px; margin-bottom: 8px; }
+.footer-links a:hover { color: var(--light); }
+.copyright { text-align: center; font-size: 13px; margin-top: 32px; padding: 20px 0; border-top: 1px solid rgba(255, 255, 255, 0.1); }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .category-grid { grid-template-columns: repeat(2, 1fr); }
+  .benefits-container, .product-grid, .footer-content { grid-template-columns: 1fr; }
+  .hero-content, .about-content { flex-direction: column; text-align: center; }
+  .hero h1 { font-size: 38px; }
+  .hero-description { margin: 0 auto 32px; }
+  .about-content { padding: 36px 24px; }
+  .nav-container { height: auto; flex-wrap: wrap; padding: 14px 24px; }
+}
+@media (max-width: 500px) {
+  .category-grid { grid-template-columns: 1fr; }
+  .navbar ul { gap: 16px; flex-wrap: wrap; }
+}
