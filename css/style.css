@@ -1394,3 +1394,31 @@ body:has(.hero) .about-icon {
     font-size: 30px;
   }
 }
+
+body:has(.hero) .products .product-grid {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+body:has(.hero) .products .product-card {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 900px) {
+  body:has(.hero) .products .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  body:has(.hero) .products .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
