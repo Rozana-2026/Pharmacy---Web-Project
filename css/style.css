@@ -701,7 +701,6 @@ a {
 }
 
 .nav-container {
-  min-height: 76px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -769,8 +768,10 @@ a {
 }
 
 .login-btn {
-  color: #246747;
-  border: 1px solid #246747;
+  color: #25865d;
+  font-weight: bold;
+  border: none;
+  padding: 0;
 }
 
 .register-btn {
@@ -1502,103 +1503,6 @@ body:has(.skin-hero) .product-bottom {
  body:has(.skin-hero) .product-grid {
   grid-template-columns: 1fr;
  }
-}
-
-body:has(.skin-hero) .header {
-    padding: 0;
-    background-color: #ffffff;
-}
-
-body:has(.skin-hero) .nav-container {
-    width: 90%;
-    max-width: 1200px;
-    min-height: 86px;
-    margin: 0 auto;
-    padding: 0;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 25px;
-}
-
-body:has(.skin-hero) .logo {
-    display: flex;
-    align-items: center;
-    gap: 0;
-    font-size: 28px;
-    font-weight: bold;
-    color: #174c36;
-}
-
-body:has(.skin-hero) .logo span {
-    color: #174c36;
-}
-
-body:has(.skin-hero) .logo .logo-green {
-    color: #29966a;
-}
-
-body:has(.skin-hero) .navigation {
-    display: flex;
-    align-items: center;
-    gap: 30px;
-}
-
-body:has(.skin-hero) .navigation a {
-    color: #263b32;
-    font-size: 15px;
-    font-weight: 600;
-    padding: 8px 0;
-    border: none;
-}
-
-body:has(.skin-hero) .navigation a:hover {
-    color: #29966a;
-}
-
-body:has(.skin-hero) .nav-buttons {
-    display: flex;
-    align-items: center;
-    gap: 30px;
-}
-
-body:has(.skin-hero) .login-btn {
-    display: inline-block;
-    color: #263b32;
-    background: transparent;
-    border: none;
-    padding: 0;
-    font-size: 15px;
-    font-weight: 600;
-}
-body:has(.skin-hero) .register-btn {
-    display: inline-block;
-    background-color: #19835a;
-    color: #ffffff;
-    border: none;
-    padding: 14px 26px;
-    border-radius: 10px;
-    font-size: 15px;
-    font-weight: bold;
-}
-
-@media (max-width: 900px) {
-    body:has(.skin-hero) .nav-container {
-        flex-wrap: wrap;
-        justify-content: center;
-        padding: 15px 0;
-    }
-
-    body:has(.skin-hero) .navigation {
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-}
-
-@media (max-width: 600px) {
-    body:has(.skin-hero) .nav-buttons {
-        gap: 20px;
-    }
 }
 
 
