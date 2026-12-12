@@ -1,0 +1,49 @@
+
+
+/* Header */
+.logo { color: #0f3326; }
+.logo span { color: #1b7a52; }
+.login-btn { color: #1b7a52; border-color: #1b7a52; }
+.login-btn:hover { background-color: #dff3e8; }
+.register-btn { background-color: #1b7a52; border-color: #1b7a52; color: #fff; }
+.register-btn:hover { background-color: #0f3326; border-color: #0f3326; }
+.nav a:hover, .nav a.active { color: #1b7a52; }
+
+/* Hero i katalogut */
+.catalog-hero {
+  background-image:
+    linear-gradient(rgba(11, 34, 25, 0.84), rgba(11, 34, 25, 0.84)),
+    url("https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1600&q=80");
+}
+.hero-small-text { color: #7fd6a8; }
+
+/* Seksioni */
+.catalog-section { background-color: #f3f9f6; }
+.subtitle { color: #1b7a52; }
+.catalog-heading h2 { color: #0f3326; }
+.catalog-heading p:last-child { color: #526b60; }
+
+/* Kërkimi dhe filtrat */
+.search-box { border-color: #cfe3d8; }
+.search-box span { color: #1b7a52; }
+.filter-btn { color: #154631; border-color: #cfe3d8; }
+.filter-btn:hover, .filter-btn.active { background: #1b7a52; border-color: #1b7a52; color: #fff; }
+
+/* Kartat e produkteve */
+.catalog-card { border-color: #e1eee6; }
+.catalog-card:hover { box-shadow: 0 10px 25px rgba(11, 34, 25, 0.14); }
+.product-category, .products-category { color: #1b7a52; }
+.catalog-info h3 { color: #0f3326; }
+.catalog-info p { color: #526b60; }
+.product-price { color: #1b7a52; }
+.details-btn { background: #1b7a52; }
+.details-btn:hover { background: #0f3326; }
+.no-products { color: #526b60; }
+
+/* Footer */
+.footer { background-color: #0b2219; color: #cfe6da; }
+.footer h2, .footer h3 { color: #fff; }
+.footer h2 span { color: #7fd6a8; }
+.footer-column a, .footer-column p, .footer-bottom { color: #cfe6da; }
+.footer-column a:hover { color: #7fd6a8; }
+.footer-bottom { border-top-color: rgba(255, 255, 255, 0.12); }
