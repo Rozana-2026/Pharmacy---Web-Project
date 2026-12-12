@@ -1155,3 +1155,242 @@ a {
     align-items: flex-start;
   }
 }
+
+
+body:has(.hero) .hero {
+  background:
+    radial-gradient(circle at 85% 20%, #d4f1df 0, transparent 30%),
+    linear-gradient(120deg, #eff9f3, #ffffff);
+  padding: 85px 0;
+}
+
+body:has(.hero) .hero-content {
+  gap: 65px;
+}
+
+body:has(.hero) .hero-text h1 {
+  font-size: 52px;
+  line-height: 1.15;
+  letter-spacing: -1px;
+}
+
+body:has(.hero) .hero-description {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #62766b;
+}
+
+body:has(.hero) .main-btn {
+  padding: 15px 28px;
+  border-radius: 30px;
+  box-shadow: 0 7px 18px rgba(41, 150, 106, 0.2);
+  transition: all 0.3s ease;
+}
+
+body:has(.hero) .main-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(41, 150, 106, 0.3);
+}
+
+body:has(.hero) .image-placeholder {
+  min-height: 350px;
+  border: 1px solid #d5eddf;
+  border-radius: 28px;
+  background: linear-gradient(135deg, #c6ebd5, #f0faf3);
+  box-shadow: 0 18px 40px rgba(36, 120, 78, 0.14);
+}
+
+body:has(.hero) .benefits {
+  padding: 35px 0;
+}
+
+body:has(.hero) .benefits-container {
+  gap: 20px;
+}
+
+body:has(.hero) .benefit {
+  background: #f3faf5;
+  padding: 22px;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+body:has(.hero) .benefit:hover {
+  transform: translateY(-5px);
+}
+
+body:has(.hero) .benefit span {
+  font-size: 38px;
+}
+
+body:has(.hero) .benefit h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+
+body:has(.hero) .categories .section-heading,
+body:has(.hero) .products .section-heading {
+  margin-bottom: 35px;
+}
+
+body:has(.hero) .categories .section-heading h2,
+body:has(.hero) .products .section-heading h2 {
+  font-size: 36px;
+  letter-spacing: -0.5px;
+}
+
+
+body:has(.hero) .categories {
+  padding: 70px 0;
+  background: #f7fbf8;
+}
+
+body:has(.hero) .category-grid {
+  gap: 24px;
+}
+
+body:has(.hero) .category-card {
+  padding: 32px 22px;
+  border: 1px solid #e4eee7;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(23, 76, 54, 0.05);
+  transition: all 0.3s ease;
+}
+
+body:has(.hero) .category-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 28px rgba(23, 76, 54, 0.11);
+  border-color: #b8dfc7;
+}
+
+body:has(.hero) .category-icon {
+  font-size: 50px;
+  margin-bottom: 18px;
+}
+
+body:has(.hero) .category-card h3 {
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+body:has(.hero) .category-card p {
+  line-height: 1.6;
+}
+
+body:has(.hero) .products {
+  padding: 70px 0;
+  background: #ffffff;
+}
+
+body:has(.hero) .products .product-grid {
+  gap: 25px;
+}
+
+body:has(.hero) .products .product-card {
+  padding: 35px 22px;
+  border-radius: 18px;
+  border: 1px solid #e1eee5;
+  background: #f7fbf8;
+  box-shadow: 0 6px 20px rgba(23, 76, 54, 0.05);
+  transition: all 0.3s ease;
+}
+
+body:has(.hero) .products .product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 28px rgba(23, 76, 54, 0.11);
+}
+
+body:has(.hero) .products .product-icon {
+  font-size: 70px;
+  margin-bottom: 18px;
+}
+
+body:has(.hero) .products .product-card h3 {
+  font-size: 19px;
+}
+
+body:has(.hero) .products .product-link {
+  display: inline-block;
+  transition: color 0.3s ease;
+}
+
+body:has(.hero) .products .product-link:hover {
+  color: #176b49;
+}
+
+
+body:has(.hero) .about-section {
+  padding: 75px 0;
+  background: linear-gradient(120deg, #eaf7ef, #f6fbf8);
+}
+
+body:has(.hero) .about-content {
+  gap: 45px;
+}
+
+body:has(.hero) .about-content h2 {
+  font-size: 38px;
+  line-height: 1.2;
+}
+
+body:has(.hero) .about-content p:not(.subtitle) {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+body:has(.hero) .about-icon {
+  color: #29966a;
+  opacity: 0.8;
+}
+
+
+@media (max-width: 900px) {
+  body:has(.hero) .hero-content {
+    gap: 35px;
+  }
+
+  body:has(.hero) .hero-text h1 {
+    font-size: 40px;
+  }
+
+  body:has(.hero) .products .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  body:has(.hero) .hero {
+    padding: 55px 0;
+  }
+
+  body:has(.hero) .hero-text h1 {
+    font-size: 34px;
+  }
+
+  body:has(.hero) .image-placeholder {
+    min-height: 250px;
+  }
+
+  body:has(.hero) .benefit {
+    padding: 18px;
+  }
+
+  body:has(.hero) .categories,
+  body:has(.hero) .products {
+    padding: 50px 0;
+  }
+
+  body:has(.hero) .categories .section-heading h2,
+  body:has(.hero) .products .section-heading h2 {
+    font-size: 29px;
+  }
+
+  body:has(.hero) .products .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  body:has(.hero) .about-content h2 {
+    font-size: 30px;
+  }
+}
