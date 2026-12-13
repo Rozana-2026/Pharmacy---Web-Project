@@ -347,3 +347,39 @@ ul {
   padding: 20px 0;
   border-top: 1px solid rgba(255, 255, 255, 0.12);
 }
+
+@media (max-width: 900px) {
+  .header .nav-container {
+    height: auto;
+    flex-wrap: wrap;
+    padding: 14px 24px;
+  }
+
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .header .navbar {
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .login-page {
+    padding: 40px 16px;
+  }
+
+  .login-card {
+    padding: 32px 22px;
+  }
+
+  .login-options {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
