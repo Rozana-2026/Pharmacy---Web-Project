@@ -1,0 +1,43 @@
+:root {
+  --dark: #0f3326;
+  --mid: #154631;
+  --green: #1b7a52;
+  --light: #7fd6a8;
+  --tint: #dff3e8;
+  --muted: #526b60;
+  --border: #cfe3d8;
+  --bg: #f3f9f6;
+  --shadow: 0 8px 24px rgba(11, 34, 25, 0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #1c352b;
+  background: var(--bg);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
