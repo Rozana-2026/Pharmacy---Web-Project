@@ -225,3 +225,105 @@ login-section {
   border-color: var(--green);
   box-shadow: 0 0 0 4px var(--tint);
 }
+
+.password-wraper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-wraper .form-control {
+  padding-right: 46px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 14px;
+  background: none;
+  border: none;
+  color: var(--muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  transition: 0.2s;
+}
+
+.toggle-password:hover {
+  color: var(--green);
+}
+
+.form_options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 24px;
+  font-size: 14px;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.remember-me input[type="checkbox"] {
+  accent-color: var(--green);
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.forgot-link {
+  color: var(--green);
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.forgot-link:hover {
+  color: var(--dark);
+  text-decoration: underline;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 14px 24px;
+  background: var(--green);
+  color: #fff;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.submit-btn:hover {
+  background: var(--dark);
+  transform: translateY(-2px);
+}
+
+.register-prompt {
+  text-align: center;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #e1eee6;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.register-prompt a {
+  color: var(--green);
+  font-weight: 700;
+  margin-left: 4px;
+}
+
+.register-prompt a:hover {
+  color: var(--dark);
+  text-decoration: underline;
+}
