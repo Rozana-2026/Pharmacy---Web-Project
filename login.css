@@ -41,3 +41,57 @@ ul {
   margin: 0 auto;
   padding: 0 24px;
 }
+
+.header {
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.header .nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80px;
+  gap: 24px;
+}
+
+.header .logo {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--dark);
+  white-space: nowrap;
+}
+
+.header .logo span {
+  color: var(--green);
+}
+
+.header .navbar ul,
+.header .nav-buttons {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  font-weight: 600;
+}
+
+.header .navbar a:hover,
+.header .login-btn:hover,
+.header .login-btn.active {
+  color: var(--green);
+}
+
+.header .register-btn {
+  display: inline-block;
+  background: var(--green);
+  color: #fff;
+  padding: 11px 24px;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.header .register-btn:hover {
+  background: var(--dark);
+}
