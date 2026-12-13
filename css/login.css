@@ -274,3 +274,24 @@ ul {
   margin-top: 12px;
   color: var(--green);
 }
+
+.login-register {
+  text-align: center;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #e1eee6;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.login-register a {
+  color: var(--green);
+  font-weight: 700;
+  margin-left: 4px;
+  transition: 0.2s;
+}
+
+.login-register a:hover {
+  color: var(--dark);
+  text-decoration: underline;
+}
