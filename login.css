@@ -164,3 +164,64 @@ login-section {
   font-weight: 700;
 }
 
+.login-form-box {
+  padding: 52px 46px;
+}
+
+.login-header {
+  margin-bottom: 28px;
+}
+
+.login-header .subtitle {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--green);
+  margin-bottom: 8px;
+}
+
+.login-header h1 {
+  font-size: 30px;
+  color: var(--dark);
+  margin-bottom: 6px;
+}
+
+.login-header p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--dark);
+  margin-bottom: 8px;
+}
+
+.form-control {
+  width: 100%;
+  padding: 13px 16px;
+  font-family: inherit;
+  font-size: 15px;
+  color: #1c352b;
+  background: #fff;
+  border: 1,5px solid var(--border);
+  border-radius: 10px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.form-control::placeholder {
+  color: #8ba398;
+}
+
+.form-control:focus {
+  border-color: var(--green);
+  box-shadow: 0 0 0 4px var(--tint);
+}
