@@ -184,3 +184,31 @@ ul {
   border-color: var(--green);
   box-shadow: 0 0 0 4px var(--tint);
 }
+
+.password-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-box input {
+  padding-right: 46px;
+}
+
+.toggle-password-btn {
+  position: absolute;
+  right: 14px;
+  background: none;
+  border: none;
+  color: var(--muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  transition: 0.2s;
+}
+
+.toggle-password-btn:hover {
+  color: var(--green);
+}
