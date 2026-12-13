@@ -327,3 +327,49 @@ login-section {
   color: var(--dark);
   text-decoration: underline;
 }
+
+.footer {
+  background: #0b2219;
+  color: #cfe6da;
+  margin-top: auto;
+  padding-top: 56px;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 40px;
+}
+
+.footer h3,
+.footer-logo {
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.footer-logo {
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.footer-logo span {
+  color: var(--light);
+}
+
+.footer p
+.footer li {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.forgot-link a:hover {
+  color: var(--light);
+}
+
+.copyright {
+  text-align: center;
+  font-size: 13px;
+  margin-top: 32px;
+  padding: 20px 0;
+  border-top: 1px solid rgba(255, 255, 255,0.1);
+}
