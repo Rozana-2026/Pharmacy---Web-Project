@@ -247,3 +247,30 @@ ul {
   color: var(--dark);
   text-decoration: underline;
 }
+
+.login-submit {
+  width: 100%;
+  padding: 14px 24px;
+  background: var(--green);
+  color: #fff;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.login-submit:hover {
+  background: var(--dark);
+  transform: translateY(-2px);
+}
+
+.login-message {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 12px;
+  color: var(--green);
+}
