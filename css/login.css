@@ -295,3 +295,55 @@ ul {
   color: var(--dark);
   text-decoration: underline;
 }
+
+.footer {
+  background: #0b2219;
+  color: #cfe6da;
+  padding-top: 56px;
+  margin-top: auto;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 36px;
+}
+
+.footer-brand h2 {
+  font-size: 26px;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.footer-brand h2 span {
+  color: var(--light);
+}
+
+.footer-column h3 {
+  color: #fff;
+  font-size: 17px;
+  margin-bottom: 14px;
+}
+
+.footer-column p,
+.footer-column a {
+  display: block;
+  font-size: 14px;
+  color: #cfe6da;
+  margin-bottom: 8px;
+  transition: 0.2s;
+}
+
+.footer-column a:hover {
+  color: var(--light);
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 13px;
+  color: #cfe6da;
+  margin-top: 36px;
+  padding: 20px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
