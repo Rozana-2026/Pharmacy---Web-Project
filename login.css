@@ -95,3 +95,47 @@ ul {
 .header .register-btn:hover {
   background: var(--dark);
 }
+
+login-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 70px 24px;
+  background: var(--bg);
+}
+
+.login-wrapper {
+  width: 100%;
+  max-width: 960px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+}
+
+.login-banner {
+  background: linear-gradient(135deg, #0b2219, var(--mid));
+  color: #fff;
+  padding: 52px 42px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-banner .subtitle {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--light);
+  margin-bottom: 12px;
+}
+
+.login-banner h2 {
+  font-size: 34px;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
