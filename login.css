@@ -373,3 +373,41 @@ login-section {
   padding: 20px 0;
   border-top: 1px solid rgba(255, 255, 255,0.1);
 }
+
+@media (max-width: 900px) {
+  .header .nav-container {
+    height: auto;
+    flex-wrap: wrap;
+    padding: 14px 24px;
+  }
+
+  .login-wrapper {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+  }
+
+  .login-banner,
+  .login-form-box {
+    padding: 36px 32px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .header .navbar ul {
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .login-section {
+    padding: 28px 20px;
+  }
+
+  .form-options {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
