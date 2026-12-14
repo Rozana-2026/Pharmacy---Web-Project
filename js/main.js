@@ -37,7 +37,7 @@ function searchProducts() {
             productDescription.includes(searchText);
 
 
-            
+
         if (matchesSearch) {
 
 
@@ -55,3 +55,22 @@ function searchProducts() {
 
 
     });
+
+    if (noProducts) {
+
+
+        if (visibleProducts === 0) {
+            noProducts.style.display = "block";
+        } else {
+            noProducts.style.display = "none";
+        }
+
+
+    }
+
+
+}
+
+
+
+searchInput.addEventListener("input", searchProducts);
