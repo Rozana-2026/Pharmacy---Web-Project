@@ -390,3 +390,54 @@ a {
   color: var(--dark);
   font-size: 15px;
 }
+
+.values-section {
+  padding: 80px 0;
+  background: #fff;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.value-card {
+  background: var(--bg);
+  padding: 36px 28px;
+  border-radius: 12px;
+  border: 1.5px solid var(--border);
+  transition: 0.25s;
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+  border-color: var(--green);
+}
+
+.value-icon {
+  width: 50px;
+  height: 50px;
+  background: var(--green);
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.value-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 10px;
+}
+
+.value-card p {
+  color: var(--muted);
+  font-size: 15px;
+}
