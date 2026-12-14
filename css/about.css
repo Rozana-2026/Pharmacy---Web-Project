@@ -512,3 +512,61 @@ a {
   color: var(--muted);
   font-size: 15px;
 }
+
+.about-cta {
+  padding: 70px 0;
+  background: #fff;
+}
+
+.cta-box {
+  background: linear-gradient(135deg, var(--dark), var(--mid));
+  color: #fff;
+  padding: 56px 32px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.cta-box h2 {
+  font-size: 30px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.cta-box p {
+  color: #cfe6da;
+  margin-bottom: 28px;
+  font-size: 16px;
+}
+
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  background: var(--green);
+  color: #fff;
+  padding: 13px 28px;
+  border-radius: 10px;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.btn-primary:hover {
+  background: #239666;
+}
+
+.btn-secondary {
+  background: #fff;
+  color: var(--dark);
+  padding: 13px 28px;
+  border-radius: 10px;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.btn-secondary:hover {
+  background: var(--tint);
+}
