@@ -622,3 +622,41 @@ a {
   padding: 20px 0;
   border-top: 1px solid rgba(255, 255, 255, 0.12);
 }
+
+@media (max-width: 900px) {
+  .header .nav-container {
+    height: auto;
+    flex-wrap: wrap;
+    padding: 14px 24px;
+  }
+
+  .story-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .about-hero h1 {
+    font-size: 32px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
