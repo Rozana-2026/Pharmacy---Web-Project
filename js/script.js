@@ -51,6 +51,6 @@ filterButtons.forEach(function(button) {
 
         filterProducts();
     });
-});
+}); 
 
 
