@@ -1,7 +1,7 @@
-const searchInput = document.getElementByld("product-search");
+const searchInput = document.getElementById("product-search")
 const filterButtons = document.querySelectorAll(".filter-btn");
 const productCards = document.querySelectorAll(".catalog-card");
-const noProducts = document.getElementByld("no-products");
+const noProducts = document.getElementById("no-products")
 
 
 let selectedCategory = "all";
