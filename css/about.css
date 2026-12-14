@@ -357,3 +357,36 @@ a {
   font-weight: 600;
   color: var(--dark);
 }
+
+.stats-section {
+  padding: 60px 0;
+  background: var(--bg);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.stat-card {
+  background: #fff;
+  padding: 32px 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: var(--shadow);
+  border-bottom: 4px solid var(--green);
+}
+
+.stat-card h3 {
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--green);
+  margin-bottom: 6px;
+}
+
+.stat-card p {
+  font-weight: 600;
+  color: var(--dark);
+  font-size: 15px;
+}
